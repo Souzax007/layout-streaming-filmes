@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrossel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#">MeuSite</a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Pesquisar..." class="search-bar" id="search-input" aria-label="Buscar produtos ou conteúdo">
+                <ul id="suggestions-list" class="suggestions-list" aria-live="polite"></ul> <!-- Lista de sugestões -->
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Serviços</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+            <div class="menu-toggle" aria-label="Abrir menu" tabindex="0">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contêiner principal do carrossel -->
+    <div class="carousel-container">
+        <!-- Contêiner que contém as imagens do carrossel -->
+        <div class="carousel" id="carousel">
+            <img src="https://files.tecnoblog.net/wp-content/uploads/2022/04/batman.jpg" alt="Slide 1">
+            <img src="https://i.pinimg.com/originals/49/da/7d/49da7d8efab607e46a080cc5356509ea.jpg" alt="Slide 2" srcset="">
+            <img src="https://ingresso-a.akamaihd.net/b2b/production/uploads/article/image/2969/3250daefc562dd0e93bcd0501e33fa48.jpg" alt="Slide 3">
+        </div>
+        <!-- Botões de navegação para avançar e retroceder no carrossel -->
+        <div class="buttons">
+            <button onclick="prevSlide()">⬅</button>
+            <button onclick="nextSlide()">➡</button>
+        </div>
+    </div>
+
+    <div class="grid-container">
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+        <div class="grid-item"><img src="https://img.elo7.com.br/product/zoom/46B928F/big-poster-filme-avatar-o-caminho-da-agua-90x60-cm-lo002-presente-geek.jpg" alt="Item 1"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/fede9d6c-d7e3-41f6-a505-7d2ff4b3a555_m.jpg?2024-03-14T09:29:50.629231" alt="Item 2"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/97d33119-b36d-459f-b042-9a9730ec4fa0_m.jpg?2024-08-09T14:12:15.175350" alt="Item 3"></div>
+        <div class="grid-item"><img src="https://midias.imagemfilmes.com.br/capas/69f1d800-ff60-4687-9f0b-fd03faef87ee_m.jpg?2022-11-10T15:12:37.086932" alt="Item 4"></div>
+        <div class="grid-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTH8wi6v7z0nqYQZnGJtj099Bt0qubDu6damAfqf36V-R7u2sV3uWl_Pra7G1dTnNJEUM&usqp=CAU" alt="Item 5"></div>
+    </div>
+
+    <div class="pagination">
+        <a href="#" class="prev">&#60; Anterior</a>
+        <a href="#" class="page-number" data-page="1">1</a>
+        <a href="#" class="page-number" data-page="2">2</a>
+        <a href="#" class="page-number" data-page="3">3</a>
+        <a href="#" class="next">Próxima &#62;</a>
+    </div>
+    
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Sobre Nós</h3>
+                <p>Somos uma plataforma dedicada a fornecer os melhores conteúdos e serviços para você.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Serviços</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Redes Sociais</h3>
+                <div class="social-icons">
+                    <a href="#"><img src="facebook-icon.png" alt="Facebook"></a>
+                    <a href="#"><img src="instagram-icon.png" alt="Instagram"></a>
+                    <a href="#"><img src="twitter-icon.png" alt="Twitter"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MeuSite. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+</body>
+<script src="script.js"></script>
+</html>
